@@ -1,11 +1,11 @@
 {
-  "report-user": "Denunciar spammer",
+  "report-user": "Denunciar por spam",
   "something-went-wrong": "Algo ha salido mal",
   "not-allowed": "No tienes permiso para realizar esta acción",
   "cant-report-admin": "No puedes denunciar a un administrador como spammer",
   "user-reported": "¡Usuario denunciado!",
   "reject-and-report-selected": "Rechazar y denunciar seleccionados",
-  "reject-and-report-confirm": "¿Denunciar %1 registro(s) seleccionado(s) a StopForumSpam y rechazarlo(s)? La denuncia no se puede deshacer.",
+  "reject-and-report-confirm": "¿Quieres denunciar a StopForumSpam los registros seleccionados (%1) y rechazarlos? Esta acción no se puede deshacer.",
   "bulk-report-result": "%1 denunciados y rechazados, %2 fallidos.",
   "sfs-not-enabled": "Stop Forum Spam no está activado",
   "sfs-api-key-not-set": "No se ha configurado la clave de API de Stop Forum Spam; consigue una en stopforumspam.com/keys",
