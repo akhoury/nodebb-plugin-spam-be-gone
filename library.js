@@ -142,7 +142,7 @@ async function renderAdmin(req, res) {
 	res.render(`admin/plugins/${pluginData.nbbId}`, {
 		nbbId: pluginData.nbbId,
 		akismet,
-		title: 'Spam Be Gone',
+		title: '[[spam-be-gone:plugin-name]]',
 	});
 }
 
@@ -602,7 +602,7 @@ Plugin.admin = {
 		custom_header.plugins.push({
 			route: `/plugins/${pluginData.nbbId}`,
 			icon: pluginData.faIcon,
-			name: pluginData.name,
+			name: '[[spam-be-gone:plugin-name]]',
 		});
 		callback(null, custom_header);
 	},

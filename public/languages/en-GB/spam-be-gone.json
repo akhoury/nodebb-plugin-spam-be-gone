@@ -1,4 +1,5 @@
 {
+  "plugin-name": "Spam Be Gone",
   "report-user": "Report spammer",
   "something-went-wrong": "Something went wrong",
   "not-allowed": "You are not allowed to perform this action",
@@ -24,5 +25,25 @@
   "enable-recaptcha-login": "Enable Re-Captcha on login page as well",
   "enable-hcaptcha-login": "Enable hCaptcha on login page as well",
   "cfturnstile-topic-1": "To check every user registration. You need an API key from Cloudflare Turnstile, get yours from ",
-  "enable-cfturnstile-login": "Enable Cloudflare Turnstile on login page as well"
+  "enable-cfturnstile-login": "Enable Cloudflare Turnstile on login page as well",
+  "akismet-stats": "Akismet checked <strong>%1</strong> posts and caught <strong>%2</strong> spam posts.",
+  "akismet-api-key": "Akismet API Key",
+  "akismet-api-key-placeholder": "Akismet API Key here",
+  "akismet-ham-min-reputation": "HAM Minimum Reputation",
+  "akismet-flag-min-reputation": "Flagging Minimum Reputation",
+  "honeypot-api-key": "Honeypot API Key",
+  "honeypot-api-key-placeholder": "Honeypot API Key here",
+  "recaptcha-public-key": "Re-Captcha Public API Key",
+  "recaptcha-public-key-placeholder": "Public API Key here",
+  "recaptcha-private-key": "Re-Captcha Private API Key",
+  "recaptcha-private-key-placeholder": "Private (Secret) API Key here",
+  "stopforumspam-api-key": "StopForumSpam API Key",
+  "stopforumspam-api-key-placeholder": "API key here",
+  "hcaptcha-site-key": "hCaptcha Site Key",
+  "hcaptcha-secret-key": "hCaptcha Secret Key",
+  "cfturnstile-site-key": "Cloudflare Turnstile Site Key",
+  "cfturnstile-api-key": "Cloudflare Turnstile API Key",
+  "empty-fields-not-allowed": "Empty fields not allowed!",
+  "reload-required": "Reload Required",
+  "reload-required-message": "Please reload your NodeBB to have your changes take effect"
 }
