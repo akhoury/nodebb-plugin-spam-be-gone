@@ -1,4 +1,5 @@
 {
+  "plugin-name": "סינון ספאם",
   "report-user": "דיווח על ספאמר",
   "something-went-wrong": "משהו השתבש",
   "not-allowed": "אין לך הרשאה לבצע פעולה זו",
@@ -24,5 +25,25 @@
   "enable-recaptcha-login": "להפעיל Re-Captcha גם בדף ההתחברות",
   "enable-hcaptcha-login": "להפעיל hCaptcha גם בדף ההתחברות",
   "cfturnstile-topic-1": "לבדיקת כל הרשמה של משתמש. צריך מפתח API של Cloudflare Turnstile, אפשר לקבל אחד ב־",
-  "enable-cfturnstile-login": "להפעיל Cloudflare Turnstile גם בדף ההתחברות"
+  "enable-cfturnstile-login": "להפעיל Cloudflare Turnstile גם בדף ההתחברות",
+  "akismet-stats": "Akismet בדק <strong>%1</strong> פוסטים ותפס <strong>%2</strong> פוסטים של ספאם.",
+  "akismet-api-key": "מפתח API של Akismet",
+  "akismet-api-key-placeholder": "הזינו כאן מפתח API של Akismet",
+  "akismet-ham-min-reputation": "מוניטין מינימלי לסיווג כתקין (HAM)",
+  "akismet-flag-min-reputation": "מוניטין מינימלי לדיווח כספאם",
+  "honeypot-api-key": "מפתח API של Honeypot",
+  "honeypot-api-key-placeholder": "הזינו כאן מפתח API של Honeypot",
+  "recaptcha-public-key": "מפתח API ציבורי של Re-Captcha",
+  "recaptcha-public-key-placeholder": "הזינו כאן מפתח API ציבורי",
+  "recaptcha-private-key": "מפתח API פרטי של Re-Captcha",
+  "recaptcha-private-key-placeholder": "הזינו כאן מפתח API פרטי (סודי)",
+  "stopforumspam-api-key": "מפתח API של StopForumSpam",
+  "stopforumspam-api-key-placeholder": "הזינו כאן מפתח API",
+  "hcaptcha-site-key": "מפתח אתר של hCaptcha",
+  "hcaptcha-secret-key": "מפתח סודי של hCaptcha",
+  "cfturnstile-site-key": "מפתח אתר של Cloudflare Turnstile",
+  "cfturnstile-api-key": "מפתח API של Cloudflare Turnstile",
+  "empty-fields-not-allowed": "אי אפשר להשאיר שדות ריקים!",
+  "reload-required": "נדרשת טעינה מחדש",
+  "reload-required-message": "יש לטעון מחדש את NodeBB כדי שהשינויים ייכנסו לתוקף"
 }

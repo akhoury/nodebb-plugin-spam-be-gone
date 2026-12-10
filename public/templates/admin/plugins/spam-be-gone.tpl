@@ -44,19 +44,19 @@
                                     {{tx("spam-be-gone:akismet-topic-1")}} <a target="_blank" href="http://akismet.com/">akismet.com</a>
                                 </p>
                                 {{{ if akismet.checks }}}
-                                <p>Akismet checked <strong>{akismet.checks}</strong> posts and caught <strong>{akismet.spam}</strong> spam posts.</p>
+                                <p>{{tx("spam-be-gone:akismet-stats", akismet.checks, akismet.spam)}}</p>
                                 {{{ end }}}
                                 <div class="mb-3">
-                                    <label class="form-label" for="akismetApiKey">Akismet API Key</label>
-                                    <input placeholder="Akismet API Key here" type="text" class="form-control" id="akismetApiKey" name="akismetApiKey"/>
+                                    <label class="form-label" for="akismetApiKey">{{tx("spam-be-gone:akismet-api-key")}}</label>
+                                    <input placeholder="{{tx("spam-be-gone:akismet-api-key-placeholder")}}" type="text" class="form-control" id="akismetApiKey" name="akismetApiKey"/>
                                 </div>
                                 <div class="mb-3">
-                                    <label class="form-label" for="akismetMinReputationHam">HAM Minimum Reputation</label>
+                                    <label class="form-label" for="akismetMinReputationHam">{{tx("spam-be-gone:akismet-ham-min-reputation")}}</label>
                                     <input placeholder="10" type="number" class="form-control" id="akismetMinReputationHam" name="akismetMinReputationHam"/>
                                 </div>
                                 <p class="form-text">{{tx("spam-be-gone:akismet-topic-2")}}</p>
                                 <div class="mb-3">
-                                    <label class="form-label" for="akismetFlagReporting">Flagging Minimum Reputation</label>
+                                    <label class="form-label" for="akismetFlagReporting">{{tx("spam-be-gone:akismet-flag-min-reputation")}}</label>
                                     <input placeholder="5" type="text" class="form-control" id="akismetFlagReporting" name="akismetFlagReporting"/>
                                 </div>
                                 <p class="form-text">{{tx("spam-be-gone:akismet-topic-3")}}</p>
@@ -74,8 +74,8 @@
                                     {{tx("spam-be-gone:honeypot-topic-1")}}<a target="_blank" href="http://www.projecthoneypot.org/">projecthoneypot.org</a>
                                 </p>
                                 <div class="mb-3">
-                                    <label class="form-label" for="honeypotApiKey">Honeypot API Key</label>
-                                    <input placeholder="Honeypot API Key here" type="text" class="form-control" id="honeypotApiKey" name="honeypotApiKey"/>
+                                    <label class="form-label" for="honeypotApiKey">{{tx("spam-be-gone:honeypot-api-key")}}</label>
+                                    <input placeholder="{{tx("spam-be-gone:honeypot-api-key-placeholder")}}" type="text" class="form-control" id="honeypotApiKey" name="honeypotApiKey"/>
                                 </div>
                             </div>
                         </div>
@@ -92,12 +92,12 @@
                                 </p>
 
                                 <div class="mb-3" style="width:45%;">
-                                    <label for="recaptchaPublicKey">Re-Captcha Public API Key</label>
-                                    <input placeholder="Public API Key here" type="text" class="recaptchaKey form-control" id="recaptchaPublicKey" name="recaptchaPublicKey"/>
+                                    <label for="recaptchaPublicKey">{{tx("spam-be-gone:recaptcha-public-key")}}</label>
+                                    <input placeholder="{{tx("spam-be-gone:recaptcha-public-key-placeholder")}}" type="text" class="recaptchaKey form-control" id="recaptchaPublicKey" name="recaptchaPublicKey"/>
                                 </div>
                                 <div class="mb-3" style="width:45%;">
-                                    <label for="recaptchaPrivateKey">Re-Captcha Private API Key</label>
-                                    <input placeholder="Private (Secret) API Key here" type="text" class="recaptchaKey form-control" id="recaptchaPrivateKey" name="recaptchaPrivateKey"/>
+                                    <label for="recaptchaPrivateKey">{{tx("spam-be-gone:recaptcha-private-key")}}</label>
+                                    <input placeholder="{{tx("spam-be-gone:recaptcha-private-key-placeholder")}}" type="text" class="recaptchaKey form-control" id="recaptchaPrivateKey" name="recaptchaPrivateKey"/>
                                 </div>
 
                                 <p class="form-text">
@@ -121,8 +121,8 @@
                                     {{tx("spam-be-gone:stopforumspam-topic-1")}}<a target="_blank" href="https://www.stopforumspam.com/keys">stopforumspam.com/keys</a>
                                 </p>
                                 <div class="mb-3" style="width:45%;">
-                                    <label class="form-label" for="stopforumspamApiKey">StopForumSpam API Key</label>
-                                    <input placeholder="API key here" type="text" class="stopforumspamApiKey form-control" id="stopforumspamApiKey" name="stopforumspamApiKey"/>
+                                    <label class="form-label" for="stopforumspamApiKey">{{tx("spam-be-gone:stopforumspam-api-key")}}</label>
+                                    <input placeholder="{{tx("spam-be-gone:stopforumspam-api-key-placeholder")}}" type="text" class="stopforumspamApiKey form-control" id="stopforumspamApiKey" name="stopforumspamApiKey"/>
                                 </div>
                             </div>
                         </div>
@@ -138,11 +138,11 @@
                                     {{tx("spam-be-gone:hcaptcha-topic-1")}}<a target="_blank" href="https://dashboard.hcaptcha.com">https://dashboard.hcaptcha.com</a>
                                 </p>
                                 <div class="mb-3">
-                                    <label class="form-label" for="hCaptchaSiteKey">hCaptcha Site Key</label>
+                                    <label class="form-label" for="hCaptchaSiteKey">{{tx("spam-be-gone:hcaptcha-site-key")}}</label>
                                     <input type="text" class="form-control" id="hCaptchaSiteKey" name="hCaptchaSiteKey" />
                                 </div>
                                 <div class="mb-3">
-                                    <label class="form-label" for="hCaptchaSecretKey">hCaptcha Secret Key</label>
+                                    <label class="form-label" for="hCaptchaSecretKey">{{tx("spam-be-gone:hcaptcha-secret-key")}}</label>
                                     <input type="text" class="form-control" id="hCaptchaSecretKey" name="hCaptchaSecretKey" />
                                 </div>
                                 <div class="form-check">
@@ -163,11 +163,11 @@
                                     {{tx("spam-be-gone:cfturnstile-topic-1")}}<a target="_blank" href="https://developers.cloudflare.com/turnstile/get-started/">Cloudflare Turnstile</a>
                                 </p>
                                 <div class="mb-3">
-                                    <label class="form-label" for="cfturnstileSiteKey">Cloudflare Turnstile Site Key</label>
+                                    <label class="form-label" for="cfturnstileSiteKey">{{tx("spam-be-gone:cfturnstile-site-key")}}</label>
                                     <input type="text" class="form-control" id="cfturnstileSiteKey" name="cfturnstileSiteKey" />
                                 </div>
                                 <div class="mb-3">
-                                    <label class="form-label" for="cfturnstileApiKey">Cloudflare Turnstile API Key</label>
+                                    <label class="form-label" for="cfturnstileApiKey">{{tx("spam-be-gone:cfturnstile-api-key")}}</label>
                                     <input type="text" class="form-control" id="cfturnstileApiKey" name="cfturnstileApiKey"/>
                                 </div>
                                 <div class="form-check">

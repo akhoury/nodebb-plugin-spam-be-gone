@@ -40,14 +40,14 @@ define('admin/plugins/spam-be-gone', ['settings', 'alerts'], function (Settings,
 					el = $(el);
 					el.parent().addClass('has-error');
 				});
-				alerts.error('Empty fields not allowed!');
+				alerts.error('[[spam-be-gone:empty-fields-not-allowed]]');
 			} else {
 				Settings.save(nbbId, wrapper, function () {
 					alerts.alert({
 						type: 'success',
 						alert_id: nbbId,
-						title: 'Reload Required',
-						message: 'Please reload your NodeBB to have your changes take effect',
+						title: '[[spam-be-gone:reload-required]]',
+						message: '[[spam-be-gone:reload-required-message]]',
 						clickfn: function () {
 							socket.emit('admin.reload');
 						},
